@@ -1,0 +1,11 @@
+// ============================================================================
+// Esquema Principal - Nuxt Prisma Auth Template
+// ============================================================================
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
